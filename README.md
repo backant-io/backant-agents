@@ -140,6 +140,10 @@ If Claude Code agent is not found:
 - Try rephrasing your request
 
 
+## Agent Office
+
+We also build [Agent Office](https://agentofficehq.com): AI employees for every department.
+
 ## 📜 License
 
 This project is open source and available under the [MIT License](LICENSE).
